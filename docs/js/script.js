@@ -63,7 +63,7 @@ const I18N = {
     btn_open: "Ouvrir",
 
     // leads / headers
-    overview_lead: "Je me concentre sur les fondamentaux Blue Team : triage malware, analyse orientée détection et workflows SOC. Je maintiens un lab isolé (Windows/Linux/Parrot) et publie des write-ups structurés et des notes sur les outils.",
+    overview_lead: "Je me concentre sur les fondamentaux Blue Team : triage malware, analyse orientée détection et workflows SOC. Je maintiens un lab isolé (Windows/Linux/Parrot), publie des write-ups structurés et développe Kyberen, un SIEM/SOAR né de ma formation SOC.",
     projects_lead: "Sélection organisée. Tout est défensif et documenté. Aucun binaire malveillant n’est hébergé.",
     malware_lead: "Reproduit dans un lab isolé, avec une approche orientée détection : IOCs, comportements, et conclusions défensives.",
     soc_lead: "Exercices type SOC : bases réseau, approche triage de logs, playbooks simples et idées de détection.",
@@ -104,8 +104,8 @@ const I18N = {
 
     // TryHackMe
     thm_status_title: "Statut",
-    thm_status_b1: "SOC Level 1 : terminé",
-    thm_status_b2: "SOC Level 2 : en cours",
+    thm_status_b1: "SOC Level 1 : terminé (certificat, mars 2026)",
+    thm_status_b2: "Prévu : certification BTL1 et une formation en sécurité de l'IA",
     thm_status_b3: "Classement : top 3%",
     thm_about: "TryHackMe est une plateforme pratique avec des labs guidés et des scénarios type SOC. Je l’utilise pour m’entraîner au triage d’alertes, aux fondamentaux réseau et aux workflows défensifs.",
 
@@ -131,7 +131,7 @@ const I18N = {
     mini_output_text: "Write-ups, IOCs, apprentissages YARA/Sigma",
 
     // sidebar / badges
-    sidebar_role: "Étudiant cybersécurité - Blue Team & Analyse malware",
+    sidebar_role: "Étudiant ingénieur cybersécurité - Blue Team, créateur de Kyberen",
     badge_soc: "Orienté SOC",
     badge_thm: "TryHackMe top 3%",
 
@@ -141,26 +141,26 @@ const I18N = {
     doc_note: "Cette page pointe vers le Markdown correspondant dans le dépôt. Aucun binaire n’est hébergé.",
 
     // siem
-    siem_card_title: "SOAR - Moteur de détection & réponse",
-    siem_card_desc: "Plateforme SIEM/SOAR en Python : détection comportementale (Sigma), orchestration SOAR, multi-utilisateur avec MFA, et triage IA déterministe. De v1 à v13.",
-    siem_title: "SOAR",
-    siem_lead: "Plateforme SIEM/SOAR en Python (v13.4). Détection purement comportementale, sans signatures par hash : obfuscation PowerShell, binaires LOTL, ransomware, persistance, élévation de privilèges, commandes Linux et intégrité des services d'IA locale (MITRE ATLAS). Triage IA déterministe qui escalade vers une revue humaine et n'agit jamais seul. Livrée en app web Flask (SPA embarquée) et app desktop PySide6, avec cinq variantes produit sur une même base de code. Environnement lab uniquement. Périmètre défensif.",
-    siem_scope_title: "Architecture",
-    siem_arch_b1: "Ingestion multi-format - Windows Event Logs, Sysmon, PowerShell 4104, RFC 3164/5424, CEF, NXLog, Winlogbeat",
-    siem_arch_b2: "Moteur 3 couches - Signature / Comportementale / Corrélation - avec isolation d'erreurs par couche",
-    siem_arch_b3: "Règles Sigma YAML par domaine - chargeur multi-fichiers, chemins résolus relatifs au module",
-    siem_arch_b4: "Tagging MITRE ATT&CK sur chaque Signal - tactique + technique",
-    siem_arch_b5: "Score de risque 0–100, sortie JSON structurée",
-    siem_arch_b6: "Cinq variantes produit sur une même base de code (SIEM_PROFILE), axe orthogonal au mode de déploiement - un profil ne fait que réduire la surface ; une source hors-profil est refusée côté moteur",
-    siem_versions_title: "Versions",
+    siem_card_title: "Kyberen - SIEM/SOAR (v15.14)",
+    siem_card_desc: "SIEM/SOAR propriétaire pour les petites entreprises, né de ma formation SOC. IA locale, données chiffrées par défaut, détection Windows, Linux et cloud ; un humain décide de chaque action de réponse.",
+    siem_title: "Kyberen",
+    siem_lead: "Kyberen est mon projet principal : un SIEM et un SOAR pour les petites entreprises, né de ma formation SOC. Il lit les journaux sur la machine de l'entreprise, détecte les attaques, en fait des tickets et aide l'équipe à les traiter. Kyberen est propriétaire : son code source est privé et n'est pas dans ce dépôt.",
+    siem_scope_title: "Ce que fait la version 15.14 (décembre 2026)",
+    siem_arch_b1: "Données chiffrées par défaut, avec un code de secours.",
+    siem_arch_b2: "Autoprotection contre les tentatives de couper ou d'aveugler l'outil.",
+    siem_arch_b3: "IA locale : aucune API de modèle cloud, les journaux ne quittent jamais la machine.",
+    siem_arch_b4: "Réentraînement de l'IA encadré : il passe par une validation humaine.",
+    siem_arch_b5: "Autocontrôles de santé : les administrateurs sont prévenus quand l'outil lui-même a un problème.",
+    siem_arch_b6: "Détection Windows, Linux et cloud, avec corrélation (règles SigmaHQ, MITRE ATT&CK et ATLAS).",
+    siem_versions_title: "Historique des versions (apprentissage)",
     siem_v1_title: "v1 - Sigma Engine",
     siem_v1_desc: "Première version fonctionnelle. Détection Script Block PowerShell + scoring comportemental ransomware. Fichier YAML unique.",
     siem_v3_title: "v3 - Multi-format + LOTL",
     siem_v3_desc: "Syslog multi-format (RFC 3164/5424, CEF), process tree, 8 règles LOTL, spawn suspects, tagging MITRE ATT&CK. Moteur 3 couches.",
     siem_v4_title: "v4 - Persistance + Privesc + Linux",
-    siem_v4_desc: "Chargeur Sigma multi-fichiers. Persistance (registry Run, WMI sub), élévation de privilèges (UAC bypass, Mimikatz), détection Linux (chmod +s, reverse shell).",
-  siem_v5_title: "v5 - Pipeline Linux complet",
-  siem_v5_desc: "Détection auditd au niveau kernel, auth PAM/SSH, outils offensifs (bloodhound, chisel, lazagne), kernel exploits (DirtyCow, Dirty Pipe), container escape. Dispatch conditionnel par OS.",
+    siem_v4_desc: "Chargeur Sigma multi-fichiers. Persistance Windows (clés Run, abonnements WMI), élévation de privilèges (contournement UAC, vol d'identifiants), commandes Linux suspectes.",
+    siem_v5_title: "v5 - Pipeline Linux complet",
+    siem_v5_desc: "Détection auditd au niveau noyau, authentification PAM/SSH, familles d'outils offensifs, exploits noyau, évasion de conteneur. Moteur conditionnel par OS.",
     siem_v6_title: "v6 - Enrichissement & baseline IA",
     siem_v6_desc: "Enrichissement des signaux, déduplication, et baseline statistique pour le scoring d'anomalies. Suite de tests d'intégration.",
     siem_v7_title: "v7 - Détection email & phishing",
@@ -177,6 +177,11 @@ const I18N = {
     siem_v12_desc: "Classifieur déterministe (Naive Bayes), échelle d'autonomie graduée, provenance anti-empoisonnement, container de tickets IA. L'IA ne décide jamais seule d'une action.",
     siem_v13_title: "v13.4 - Split produit & triage IA",
     siem_v13_desc: "Triage déterministe Naive Bayes (TP/FP/bénin) qui escalade vers revue humaine sans jamais relabelliser ; app desktop PySide6 + SPA Flask ; cinq variantes produit (SIEM Local/Réseau/Multi, SOAR Local/Multi) filtrées par un registre de profils validé au démarrage. 1 100+ tests automatisés.",
+    siem_arch_b7: "Réponse sous contrôle humain : les actions de réponse (bloquer une adresse, etc.) se font seulement sur un clic humain ; aucune action automatique. L'IA propose, un humain décide.",
+    siem_site_link: "Présentation publique : kyberen.com",
+    siem_versions_note: "Versions d'apprentissage v1 à v13.4, avant que le projet devienne Kyberen. Chaque page est un résumé court ; elle ne décrit pas le produit actuel.",
+    mini_kyb_title: "Projet principal",
+    mini_kyb_text: "Kyberen, un SIEM/SOAR propriétaire",
   },
 
   en: {
@@ -196,7 +201,7 @@ const I18N = {
     malware_lead: "Reproduced in an isolated lab, with a detection-oriented mindset: IOCs, behaviours, and defensive takeaways.",
     soc_lead: "SOC-style exercises: network basics, log triage mindset, simple playbooks, and detection ideas.",
     thm_lead: "Training progress and defensive notes. No full spoilers.",
-    overview_lead: "I focus on Blue Team fundamentals: malware triage, detection-oriented analysis, and SOC workflows. I maintain an isolated lab (Windows/Linux/Parrot) and publish structured write-ups and tooling notes.",
+    overview_lead: "I focus on Blue Team fundamentals: malware triage, detection-oriented analysis, and SOC workflows. I maintain an isolated lab (Windows/Linux/Parrot), publish structured write-ups and build Kyberen, a SIEM/SOAR born from my SOC training.",
 
     // sidebar
     nav_overview: "Overview",
@@ -232,8 +237,8 @@ const I18N = {
 
     // TryHackMe
     thm_status_title: "Status",
-    thm_status_b1: "SOC Level 1: completed",
-    thm_status_b2: "SOC Level 2: in progress",
+    thm_status_b1: "SOC Level 1: completed (certificate, March 2026)",
+    thm_status_b2: "Planned: BTL1 certification and an AI security course",
     thm_status_b3: "Ranking: top 3%",
     thm_about: "TryHackMe is a hands-on platform with guided labs and SOC-style scenarios. I use it to practice alert triage, network fundamentals, and defensive workflows.",
 
@@ -259,7 +264,7 @@ const I18N = {
     mini_output_text: "Write-ups, IOCs, YARA/Sigma learning artefacts",
 
     // sidebar / badges
-    sidebar_role: "Cybersecurity Student - Blue Team & Malware Analysis",
+    sidebar_role: "Engineering student, cybersecurity - Blue Team, creator of Kyberen",
     badge_soc: "SOC-oriented",
     badge_thm: "TryHackMe top 3%",
 
@@ -269,26 +274,26 @@ const I18N = {
     doc_note: "This page links to the corresponding Markdown in the repository. No binaries are hosted.",
 
     // siem
-    siem_card_title: "SOAR - Detection & Response Engine",
-    siem_card_desc: "Python SIEM/SOAR platform: behavioral detection (Sigma), SOAR orchestration, multi-user auth with MFA, and a deterministic AI triage layer. From v1 to v13.",
-    siem_title: "SOAR",
-    siem_lead: "Python SIEM/SOAR platform (v13.4). Pure behavioral detection, no hash signatures: PowerShell obfuscation, LOTL binaries, ransomware, persistence, privilege escalation, Linux commands, and local-AI-service integrity (MITRE ATLAS). Deterministic AI triage that escalates to human review and never acts on its own. Delivered as a Flask web app (embedded SPA) and a PySide6 desktop app, with five product variants from one codebase. Lab environment only. Defensive scope.",
-    siem_scope_title: "Architecture",
-    siem_arch_b1: "Multi-format log ingestion - Windows Event Logs, Sysmon, PowerShell 4104, RFC 3164/5424, CEF, NXLog, Winlogbeat",
-    siem_arch_b2: "3-layer engine - Signature / Behavioral / Correlation - with per-layer error isolation",
-    siem_arch_b3: "Sigma YAML rules per domain - multi-file loader, paths resolved relative to module",
-    siem_arch_b4: "MITRE ATT&CK tagging on every Signal - tactic + technique",
-    siem_arch_b5: "Risk score 0–100, structured JSON alert output",
-    siem_arch_b6: "Five product variants from one codebase (SIEM_PROFILE), orthogonal to deployment mode - a profile only reduces attack surface; out-of-profile sources are refused engine-side",
-    siem_versions_title: "Versions",
+    siem_card_title: "Kyberen - SIEM/SOAR (v15.14)",
+    siem_card_desc: "Proprietary SIEM/SOAR for small businesses, born from my SOC training. Local AI, data encrypted by default, Windows, Linux and cloud detection; a human decides every response action.",
+    siem_title: "Kyberen",
+    siem_lead: "Kyberen is my main project: a SIEM and SOAR for small businesses, born from my SOC training. It reads logs on the company's own machine, detects attacks, turns them into tickets and helps the team handle them. Kyberen is proprietary: its source code is private and is not in this repository.",
+    siem_scope_title: "What version 15.14 (December 2026) does",
+    siem_arch_b1: "Data encrypted by default, with a recovery code.",
+    siem_arch_b2: "Self-protection against attempts to switch the tool off or blind it.",
+    siem_arch_b3: "Local AI: no cloud model API, logs never leave the machine.",
+    siem_arch_b4: "Supervised AI retraining: it goes through human approval.",
+    siem_arch_b5: "Health self-checks: administrators are told when the tool itself has a problem.",
+    siem_arch_b6: "Windows, Linux and cloud detection with correlation (SigmaHQ rules, MITRE ATT&CK and ATLAS).",
+    siem_versions_title: "Version history (learning)",
     siem_v1_title: "v1 - Sigma Engine",
     siem_v1_desc: "First working version. PowerShell Script Block detection + ransomware behavioral scoring. Single YAML rule file.",
-    siem_v3_title: "v2/3 - Multi-format + LOTL",
+    siem_v3_title: "v3 - Multi-format + LOTL",
     siem_v3_desc: "Multi-format syslog (RFC 3164/5424, CEF), process tree, 8 LOTL rules, suspicious spawns, MITRE ATT&CK tagging. 3-layer engine.",
     siem_v4_title: "v4 - Persistence + Privesc + Linux",
-    siem_v4_desc: "Multi-file Sigma loader. Persistence (registry Run, WMI sub), privilege escalation (UAC bypass, Mimikatz), Linux command detection (chmod +s, reverse shell).",
+    siem_v4_desc: "Multi-file Sigma loader. Windows persistence (Run keys, WMI subscriptions), privilege escalation (UAC bypass, credential theft), suspicious Linux commands.",
     siem_v5_title: "v5 - Full Linux Pipeline",
-    siem_v5_desc: "Auditd kernel-level detection, PAM/SSH auth, offensive tools (bloodhound, chisel, lazagne), kernel exploits (DirtyCow, Dirty Pipe), container escape. OS-conditional engine.",
+    siem_v5_desc: "Auditd kernel-level detection, PAM/SSH authentication, offensive tool families, kernel exploits, container escape. OS-conditional engine.",
     siem_v6_title: "v6 - Enrichment & AI baseline",
     siem_v6_desc: "Signal enrichment, deduplication, and statistical baseline anomaly scoring. Integration test suite.",
     siem_v7_title: "v7 - Email & phishing detection",
@@ -304,6 +309,11 @@ const I18N = {
     siem_v12_title: "v12 - AI triage & AI security",
     siem_v12_desc: "Deterministic classifier (Naive Bayes), graduated autonomy ladder, anti-poisoning provenance, AI ticket container. The AI never acts on its own.",
     siem_v13_title: "v13.4 - Product split & AI triage",
+    siem_arch_b7: "Human-controlled response: response actions (blocking an address, etc.) happen only on a human click; no automatic action. The AI proposes, a human decides.",
+    siem_site_link: "Public presentation: kyberen.com",
+    siem_versions_note: "Learning versions v1 to v13.4, before the project became Kyberen. Each page is a short summary; it does not describe the current product.",
+    mini_kyb_title: "Main project",
+    mini_kyb_text: "Kyberen, a proprietary SIEM/SOAR",
     siem_v13_desc: "Deterministic Naive Bayes triage (TP/FP/benign) that escalates to review and never relabels; PySide6 desktop app + Flask SPA; five product variants (SIEM Local/Network/Multi, SOAR Local/Multi) gated by a declarative profile registry validated at startup. 1,100+ automated tests.",
   }
 };

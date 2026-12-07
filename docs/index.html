@@ -28,11 +28,11 @@
           <img class="avatar" src="./img/avatar.jpg" alt="Damien D.">
           <div class="profile-meta">
           <div class="name">Damien D.</div>
-          <div class="role" data-i18n="sidebar_role">Cybersecurity Student - Blue Team & Malware Analysis</div>
-          
+          <div class="role" data-i18n="sidebar_role">Engineering student, cybersecurity - Blue Team, creator of Kyberen</div>
+
           <div class="badges">
               <span class="pill pill-red" data-i18n="badge_soc">SOC-oriented</span>
-              <span class="pill pill-green" data-i18n="badge_thm">TryHackMe top 5%</span>
+              <span class="pill pill-green" data-i18n="badge_thm">TryHackMe top 3%</span>
           </div>
           </div>
       </div>
@@ -88,7 +88,7 @@
         <header class="hero">
           <h1 data-i18n="title" data-transmission="REVGRVJ7YmFzZTY0X2lzX25vdF9jcnlwdG99">Cybersecurity Portfolio</h1>
           <p class="lead" data-i18n="overview_lead">
-          I focus on Blue Team fundamentals: malware triage, detection-oriented analysis, and SOC workflows. I maintain an isolated lab (Windows/Linux/Parrot) and publish structured write-ups and tooling notes.
+          I focus on Blue Team fundamentals: malware triage, detection-oriented analysis, and SOC workflows. I maintain an isolated lab (Windows/Linux/Parrot), publish structured write-ups and build Kyberen, a SIEM/SOAR born from my SOC training.
           </p>
 
           <div class="hero-cards">
@@ -105,14 +105,23 @@
               <div class="mini-text" data-i18n="mini_output_text">Write-ups, IOCs, YARA/Sigma learning artefacts</div>
             </div>
             <div class="mini-card">
-              <div class="mini-title" data-i18n="mini_output_title">Output</div>
-              <div class="mini-text" data-i18n="mini_output_text">Mini SIEM</div>
+              <div class="mini-title" data-i18n="mini_kyb_title">Main project</div>
+              <div class="mini-text" data-i18n="mini_kyb_text">Kyberen, a proprietary SIEM/SOAR</div>
             </div>
           </div>
         </header>
 
         <h2 data-i18n="featured_title">Featured projects</h2>
         <div class="grid">
+          <article class="card no-thumb">
+            <div class="card-body">
+              <div class="card-title" data-i18n="siem_card_title">Kyberen - SIEM/SOAR (v15.14)</div>
+              <div class="card-desc" data-i18n="siem_card_desc">Proprietary SIEM/SOAR for small businesses, born from my SOC training. Local AI, data encrypted by default, Windows, Linux and cloud detection; a human decides every response action.</div>
+              <div class="card-actions"></div>
+              <button class="card-link" onclick="showPage('siem')" data-i18n="open">Open</button>
+            </div>
+          </article>
+
           <article class="card no-thumb">
             <div class="card-body">
               <div class="card-title" data-i18n="feat_elf_title">Linux ELF Reverse Shell - analysis</div>
@@ -162,38 +171,32 @@
             </div>
           </article>
 
-          <article class="card no-thumb">
-            <div class="card-body">
-              <div class="card-title" data-i18n="siem_card_title">SOAR - Detection &amp; Response Engine</div>
-              <div class="card-desc" data-i18n="siem_card_desc">Behavioral detection engine: PowerShell, LOTL, ransomware, persistence, privilege escalation. v3 stable - v4 current.</div>
-              <div class="card-actions"></div>
-              <button class="card-link" onclick="showPage('siem')" data-i18n="open">Open</button>
-            </div>
-          </article>
-      
         </div>
       </section>
-          
-      <!-- SIEM HUB -->
+
+      <!-- KYBEREN HUB (page key kept as "siem" for existing links) -->
       <section class="page" data-page="siem">
-        <h1 data-i18n="siem_title">SOAR</h1>
+        <h1 data-i18n="siem_title">Kyberen</h1>
         <p class="lead" data-i18n="siem_lead">
-          Sigma-based behavioral detection engine built in Python. No hash signatures - pure behavior: PowerShell obfuscation, LOTL binaries, ransomware activity, persistence mechanisms, privilege escalation, and suspicious Linux commands. Lab environment only. Defensive scope.
+          Kyberen is my main project: a SIEM and SOAR for small businesses, born from my SOC training. It reads logs on the company's own machine, detects attacks, turns them into tickets and helps the team handle them. Kyberen is proprietary: its source code is private and is not in this repository.
         </p>
 
         <div class="callout">
-          <div class="callout-title" data-i18n="siem_scope_title">Architecture</div>
+          <div class="callout-title" data-i18n="siem_scope_title">What version 15.14 (December 2026) does</div>
           <ul>
-            <li data-i18n="siem_arch_b1">Multi-format log ingestion - Windows Event Logs, Sysmon, PowerShell 4104, RFC 3164/5424, CEF, NXLog, Winlogbeat</li>
-            <li data-i18n="siem_arch_b2">3-layer engine - Signature / Behavioral / Correlation - with per-layer error isolation</li>
-            <li data-i18n="siem_arch_b3">Sigma YAML rules per domain - multi-file loader, paths resolved relative to module</li>
-            <li data-i18n="siem_arch_b4">MITRE ATT&amp;CK tagging on every Signal - tactic + technique</li>
-            <li data-i18n="siem_arch_b5">Risk score 0–100, structured JSON alert output</li>
-            <li data-i18n="siem_arch_b6">Five product variants from one codebase (SIEM_PROFILE), orthogonal to deployment mode - a profile only reduces attack surface; out-of-profile sources are refused engine-side</li>
+            <li data-i18n="siem_arch_b1">Data encrypted by default, with a recovery code.</li>
+            <li data-i18n="siem_arch_b2">Self-protection against attempts to switch the tool off or blind it.</li>
+            <li data-i18n="siem_arch_b3">Local AI: no cloud model API, logs never leave the machine.</li>
+            <li data-i18n="siem_arch_b4">Supervised AI retraining: it goes through human approval.</li>
+            <li data-i18n="siem_arch_b5">Health self-checks: administrators are told when the tool itself has a problem.</li>
+            <li data-i18n="siem_arch_b6">Windows, Linux and cloud detection with correlation (SigmaHQ rules, MITRE ATT&amp;CK and ATLAS).</li>
+            <li data-i18n="siem_arch_b7">Human-controlled response: response actions (blocking an address, etc.) happen only on a human click; no automatic action. The AI proposes, a human decides.</li>
           </ul>
+          <a class="btn" href="https://kyberen.com" target="_blank" rel="noopener" data-i18n="siem_site_link">Public presentation: kyberen.com</a>
         </div>
 
-        <h2 data-i18n="siem_versions_title">Versions</h2>
+        <h2 data-i18n="siem_versions_title">Version history (learning)</h2>
+        <p class="muted" data-i18n="siem_versions_note">Learning versions v1 to v13.4, before the project became Kyberen. Each page is a short summary; it does not describe the current product.</p>
         <div class="grid">
 
           <article class="card no-thumb">
@@ -231,7 +234,7 @@
           <article class="card no-thumb">
             <div class="card-body">
               <div class="card-title" data-i18n="siem_v4_title">v4 - Persistence + Privesc + Linux</div>
-              <div class="card-desc" data-i18n="siem_v4_desc">Multi-file Sigma loader. Persistence (registry Run, WMI sub), privilege escalation (UAC bypass, Mimikatz), Linux command detection (chmod +s, reverse shell).</div>
+              <div class="card-desc" data-i18n="siem_v4_desc">Multi-file Sigma loader. Windows persistence (Run keys, WMI subscriptions), privilege escalation (UAC bypass, credential theft), suspicious Linux commands.</div>
               <div class="card-actions"></div>
               <a class="card-link"
                 href="./doc.html?doc=Projects/SIEM_SOAR/SIEM_V4/README.md&title=Mini%20SIEM%20%E2%80%94%20v4&proj=siem_v4"
@@ -247,7 +250,7 @@
           <article class="card no-thumb">
             <div class="card-body">
               <div class="card-title" data-i18n="siem_v5_title">v5 - Full Linux Pipeline</div>
-              <div class="card-desc" data-i18n="siem_v5_desc">Auditd kernel-level detection, PAM/SSH auth, offensive tools (bloodhound, chisel, lazagne), kernel exploits (DirtyCow, Dirty Pipe), container escape. OS-conditional engine.</div>
+              <div class="card-desc" data-i18n="siem_v5_desc">Auditd kernel-level detection, PAM/SSH authentication, offensive tool families, kernel exploits, container escape. OS-conditional engine.</div>
               <div class="card-actions"></div>
               <a class="card-link"
                 href="./doc.html?doc=Projects/SIEM_SOAR/SIEM_V5/README.md&title=Mini%20SIEM%20%E2%80%94%20v5&proj=siem_v5"
@@ -351,9 +354,9 @@
               <div class="card-desc" data-i18n="siem_v11_desc">Accounts (argon2id), sessions, TOTP + FIDO2/WebAuthn MFA (YubiKey), four-eyes admin panel, TLS, active response.</div>
               <div class="card-actions"></div>
               <a class="card-link"
-                href="./doc.html?doc=Projects/SIEM_SOAR/SOAR_V11/README.md&title=SOAR%20%E2%80%94%20v11&proj=siem_v11"
-                data-doc-fr="Projects/SIEM_SOAR/SOAR_V11/README.md"
-                data-doc-en="Projects/SIEM_SOAR/SOAR_V11/README_en.md"
+                href="./doc.html?doc=Projects/SIEM_SOAR/SOAR_V11.011/README.md&title=SOAR%20%E2%80%94%20v11&proj=siem_v11"
+                data-doc-fr="Projects/SIEM_SOAR/SOAR_V11.011/README.md"
+                data-doc-en="Projects/SIEM_SOAR/SOAR_V11.011/README_en.md"
                 data-title-fr="SOAR%20%E2%80%94%20v11"
                 data-title-en="SOAR%20%E2%80%94%20v11"
                 data-proj="siem_v11"
@@ -459,8 +462,8 @@
           
           <article class="card no-thumb">
             <div class="card-body">
-              <div class="card-title" data-i18n="siem_card_title">SOAR - Detection &amp; Response Engine</div>
-              <div class="card-desc" data-i18n="siem_card_desc">Behavioral detection engine: PowerShell, LOTL, ransomware, persistence, privilege escalation. v3 stable - v4 current.</div>
+              <div class="card-title" data-i18n="siem_card_title">Kyberen - SIEM/SOAR (v15.14)</div>
+              <div class="card-desc" data-i18n="siem_card_desc">Proprietary SIEM/SOAR for small businesses, born from my SOC training. Local AI, data encrypted by default, Windows, Linux and cloud detection; a human decides every response action.</div>
               <div class="card-actions"></div>
               <button class="card-link" onclick="showPage('siem')" data-i18n="open">Open</button>
             </div>
@@ -539,8 +542,8 @@
         <div class="callout">
           <div class="callout-title" data-i18n="thm_status_title">Status</div>
           <ul>
-            <li data-i18n="thm_status_b1">SOC Level 1: completed</li>
-            <li data-i18n="thm_status_b2">SOC Level 2: in progress</li>
+            <li data-i18n="thm_status_b1">SOC Level 1: completed (certificate, March 2026)</li>
+            <li data-i18n="thm_status_b2">Planned: BTL1 certification and an AI security course</li>
             <li data-i18n="thm_status_b3">Ranking: top 3%</li>
           </ul>
           <p class="muted" data-i18n="thm_about">
