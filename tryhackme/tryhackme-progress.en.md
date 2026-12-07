@@ -5,12 +5,18 @@ title: "TryHackMe Progress"
 
 # TryHackMe — SOC / Blue Team Progression
 
-## SOC Level 1 (THM)
-Modules completed:
+## SOC Level 1 (THM) — completed
+
+Path completed, certificate obtained in March 2026.
+
+Modules covered (examples):
 - OSI Layers / TCP
 - DNS / Whois / IP / Ping
 - Networking basics
 - Simple threat identification
 
-To do:
-- Document each module in a maximum of 3 lines.
+This path is where Kyberen, my SIEM/SOAR, started (see the repository README).
+
+## Next steps
+- BTL1 certification (Blue Team Level 1).
+- An AI security course.
