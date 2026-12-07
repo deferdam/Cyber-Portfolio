@@ -39,8 +39,17 @@ résumé dans [`Projects/SIEM_SOAR/`](Projects/SIEM_SOAR/README.md).
 
 ## Parcours
 
+Formation :
+
+- **Epitech Paris** : cursus d’ingénieur (2022-2027), en dernière année.
+- **ESCP Business School** : certificat d’entrepreneuriat (septembre-décembre 2026).
+- **Université Keimyung** (Corée du Sud) : Big Data (2025-2026).
+
+Sécurité :
+
 - **TryHackMe SOC Level 1** : terminé (certificat, mars 2026).
-- **Prévu** : certification BTL1 (Blue Team Level 1) et une formation en sécurité de l’IA.
+- **En cours** : une formation en sécurité de l’IA.
+- **Prévu** : certification BTL1 (Blue Team Level 1).
 
 ---
 
@@ -85,7 +94,7 @@ Je ne mets ici que ce que j’ai réellement utilisé sur des projets ou des lab
 Ce dépôt ne contient volontairement que mes travaux liés à la cybersécurité.
 Mes projets d’école et projets systèmes restent privés, mais en voici un aperçu :
 
-- **EIP** — projet Epitech sur 3 ans, en équipe de 3 : application mobile (Flutter) + backend (Go/Firebase) ; co-fondateur, responsable sécurité applicative et backend.
+- **Projet EIP (arrêté)** — application mobile (Flutter) + backend (Go/Firebase), développée en équipe de 3.
 - **AsmMiniLib** — réimplémentation de fonctions système bas niveau en assembleur.
 - **RPG** — développement d’un jeu complet en C, architecture modulaire, moteur interne.
 - **Corewar** — VM + assembleur + “warriors”, projet algorithmique avancé.

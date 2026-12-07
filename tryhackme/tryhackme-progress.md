@@ -17,6 +17,6 @@ Modules vus (exemples) :
 
 Ce parcours est à l'origine de Kyberen, mon SIEM/SOAR (voir le README du dépôt).
 
-## Suite prévue
-- Certification BTL1 (Blue Team Level 1).
-- Une formation en sécurité de l'IA.
+## Suite
+- En cours : une formation en sécurité de l'IA.
+- Prévu : certification BTL1 (Blue Team Level 1).

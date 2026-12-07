@@ -18,5 +18,5 @@ Modules covered (examples):
 This path is where Kyberen, my SIEM/SOAR, started (see the repository README).
 
 ## Next steps
-- BTL1 certification (Blue Team Level 1).
-- An AI security course.
+- In progress: an AI security course.
+- Planned: BTL1 certification (Blue Team Level 1).

@@ -105,7 +105,7 @@ const I18N = {
     // TryHackMe
     thm_status_title: "Statut",
     thm_status_b1: "SOC Level 1 : terminé (certificat, mars 2026)",
-    thm_status_b2: "Prévu : certification BTL1 et une formation en sécurité de l'IA",
+    thm_status_b2: "En cours : une formation en sécurité de l'IA. Prévu : certification BTL1",
     thm_status_b3: "Classement : top 3%",
     thm_about: "TryHackMe est une plateforme pratique avec des labs guidés et des scénarios type SOC. Je l’utilise pour m’entraîner au triage d’alertes, aux fondamentaux réseau et aux workflows défensifs.",
 
@@ -238,7 +238,7 @@ const I18N = {
     // TryHackMe
     thm_status_title: "Status",
     thm_status_b1: "SOC Level 1: completed (certificate, March 2026)",
-    thm_status_b2: "Planned: BTL1 certification and an AI security course",
+    thm_status_b2: "In progress: an AI security course. Planned: BTL1 certification",
     thm_status_b3: "Ranking: top 3%",
     thm_about: "TryHackMe is a hands-on platform with guided labs and SOC-style scenarios. I use it to practice alert triage, network fundamentals, and defensive workflows.",
 
