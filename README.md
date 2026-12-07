@@ -1,26 +1,46 @@
-# Blue Team / Malware Analysis — Junior Cybersecurity Profile
+# Blue Team / SOC — Portfolio cybersécurité
 
 ## Pitch
 
-Étudiant en 5ᵉ année à Epitech, orienté cybersécurité avec un focus Blue Team (SOC, analyse de malwares, détection).
-Je monte un lab personnel (Windows / Linux / Parrot) pour analyser des samples, reproduire des scénarios SOC,
-écrire des règles de détection et documenter mes investigations de manière structurée et éthique.
+Étudiant ingénieur en dernière année à Epitech, orienté cybersécurité avec un focus Blue Team
+(SOC, détection, analyse de malwares). Créateur de **Kyberen**, un SIEM/SOAR né de ma formation SOC.
+Je travaille dans un lab personnel isolé (VM Windows / Linux / Parrot) pour analyser des samples, reproduire
+des scénarios SOC, écrire des règles de détection et documenter mes investigations de manière
+structurée et éthique.
 
+Site du portfolio : le dossier `docs/` (GitHub Pages).
 
 ---
 
-## Ce que je fais en ce moment
+## Kyberen — SIEM/SOAR
 
-- Parcours **SOC / Blue Team** sur TryHackMe (SOC Level 1 terminé, suite en cours).
-- Mise en place d’un **lab d’analyse malware** isolé (VM Windows, Ubuntu, Parrot).
-- Première série de rapports publics :  
-  - 1 writeup SOC / réseau (DNS, WHOIS, pings, couches réseau TCP/IP).  
-  - 1 analyse guidée de malware basée sur un sample pédagogique public, reproduite dans un lab isolé avec une lecture orientée détection (SOC / Blue Team).
+Kyberen est mon projet principal : un SIEM et un SOAR pour les petites entreprises. Il lit les
+journaux sur la machine de l’entreprise, détecte les attaques, en fait des tickets et aide l’équipe
+à les traiter. Il est né de ma formation SOC.
 
-Mon travail consiste à reproduire l’analyse dans un lab isolé, documenter la méthodologie,
-extraire les IOCs et produire une lecture orientée détection (SOC / Blue Team), dans `malware-analysis/`.
+Kyberen est **propriétaire** : le code source est privé et n’est pas dans ce dépôt. Présentation
+publique : [kyberen.com](https://kyberen.com).
 
-_(Le dépôt va évoluer au fur et à mesure de ma progression.)_
+Ce que fait la version 15.14 (décembre 2026), en mots simples :
+
+- **Chiffrement des données par défaut**, avec un code de secours.
+- **Autoprotection** contre les tentatives de couper ou d’aveugler l’outil.
+- **IA locale** : aucune API de modèle cloud, les journaux ne quittent jamais la machine.
+- **Réentraînement de l’IA encadré** : il passe par une validation humaine.
+- **Autocontrôles de santé** : les administrateurs sont prévenus quand l’outil lui-même a un problème.
+- **Détection Windows, Linux et cloud**, avec corrélation (règles SigmaHQ, MITRE ATT&CK et ATLAS).
+- **Réponse sous contrôle humain** : les actions de réponse (bloquer une adresse, etc.) se font
+  seulement sur un clic humain ; aucune action automatique. L’IA propose, un humain décide.
+
+L’historique des versions d’apprentissage (v1 à v13.4), avant que le projet devienne Kyberen, est
+résumé dans [`Projects/SIEM_SOAR/`](Projects/SIEM_SOAR/README.md).
+
+---
+
+## Parcours
+
+- **TryHackMe SOC Level 1** : terminé (certificat, mars 2026).
+- **Prévu** : certification BTL1 (Blue Team Level 1) et une formation en sécurité de l’IA.
 
 ---
 
@@ -28,53 +48,26 @@ _(Le dépôt va évoluer au fur et à mesure de ma progression.)_
 
 - **Langages :** Python, C (lecture), Bash, Dart (projet mobile), Go (backend).
 - **Systèmes & réseau :** Linux (Debian/Ubuntu), Windows, notions de réseaux (TCP/IP, DNS, WHOIS, ICMP).
-- **Outils sécurité :** Wireshark, VirtualBox, Parrot/Kali, premiers usages de Ghidra (lecture statique basique) et Procmon (analyse comportementale).
-- **Détection (en cours d’apprentissage) :** YARA, Sigma, MITRE ATT&CK.
+- **Outils sécurité :** Wireshark, VirtualBox, Parrot, premiers usages de Ghidra (lecture statique basique) et Procmon (analyse comportementale).
+- **Détection :** règles Sigma et YARA, MITRE ATT&CK et ATLAS, journaux Windows et Linux (via Kyberen).
 - **Dev & projet :** Flutter, Firebase, APIs REST, bonnes pratiques de base (CORS, auth, stockage).
 
 Je ne mets ici que ce que j’ai réellement utilisé sur des projets ou des labs.
 
 ---
 
-## Projets publics (structure prévue)
+## Ce que contient ce dépôt
 
-### 1. `malware-analysis/`
-
-> Analyses guidées de malwares ou de samples issus de sandboxes publiques, en environnement totalement isolé.
-
-Pour chaque dossier de sample :
-
-- `report.md` — rapport statique/dynamique + IOCs + mapping MITRE.
-- `notes.md` — commandes utilisées, sorties d’outils, liens de ressources.
-- **Pas de binaire publié**, uniquement du texte, des captures et éventuellement du pseudocode.
-
-### 2. `soc-labs/`
-
-> Exercices orientés SOC / blue team, souvent inspirés de TryHackMe/CTF.
-
-Exemples :
-
-- Analyse de logs réseau ou Windows.
-- Mini playbooks : “que faire si je vois X dans les logs ?”.
-- Idées de détections : premières règles Sigma / requêtes SIEM inspirées de Splunk (logique de filtrage et corrélation).
-
-### 3. `tryhackme-writeups/`
-
-> Notes synthétiques sur les rooms importantes, sans spoil total.
-
-Pour chaque room :
-
-- Objectif de la room.
-- Techniques apprises (réseau, forensic, détection, etc.).
-- Ce que j’en retiens pour un boulot de SOC / analyste.
-
-### 4. `eip-project/` (projet Epitech sur 3 ans)
-
-> Projet d’application mobile (Flutter) + backend (Go/Firebase) développé en équipe de 3.
-
-- Co-fondateur du projet (EIP).
-- Responsable sécurité applicative et backend (auth, règles de sécurité, CORS, durcissement basique).
-- Objectif : déploiement sur App Store / Google Play + création d’une vraie structure.
+| Dossier | Contenu |
+| --- | --- |
+| `malware-analysis/` | Analyse guidée d’un reverse shell Linux (ELF) : rapport, IOCs, captures, script de déchiffrement. Aucun binaire publié. |
+| `yara/` | Règles YARA d’apprentissage, écrites à partir des notes d’analyse. |
+| `Projects/SecureVault/` | Outil de chiffrement/déchiffrement de fichiers, modèle de menace, guide de sécurité, tests. |
+| `Projects/Ransomware-Behavior-Detector/` | Détection comportementale de rançongiciel (règles puis apprentissage automatique) sur données synthétiques. |
+| `Projects/SIEM_SOAR/` | Résumés des versions d’apprentissage v1 à v13.4, devenues Kyberen (code privé). |
+| `tryhackme/` | Notes de progression TryHackMe (sans spoilers). |
+| `tools/` | Ressources d’apprentissage YARA / Sigma. |
+| `docs/` | Le site du portfolio (FR / EN), avec un petit mode CTF. |
 
 ---
 
@@ -84,14 +77,15 @@ Pour chaque room :
 - Aucune portion de code provenant d’un projet d’école privé, d’un travail d’équipe confidentiel ou d’un environnement professionnel n’est publiée sans autorisation.
 - Les analyses de malwares sont réalisées **strictement dans un environnement isolé**, hors réseau public (VMs en Internal Network).
 - Les exemples d’IOCs, règles YARA et Sigma sont pédagogiques et ne permettent pas de reproduire des actions malveillantes.
-- Aucun nom, identifiant, ou donnée personnelle d'un membre d’équipe n’est publié.
+- Aucun nom, identifiant, ou donnée personnelle d’un membre d’équipe n’est publié.
 - Le but du dépôt est **l’apprentissage**, la détection et la compréhension des menaces, jamais leur utilisation offensive.
 
 ## Autres projets techniques (hors cybersécurité)
 
-Ce dépôt ne contient volontairement que mes travaux liés à la cybersécurité.  
+Ce dépôt ne contient volontairement que mes travaux liés à la cybersécurité.
 Mes projets d’école et projets systèmes restent privés, mais en voici un aperçu :
 
+- **EIP** — projet Epitech sur 3 ans, en équipe de 3 : application mobile (Flutter) + backend (Go/Firebase) ; co-fondateur, responsable sécurité applicative et backend.
 - **AsmMiniLib** — réimplémentation de fonctions système bas niveau en assembleur.
 - **RPG** — développement d’un jeu complet en C, architecture modulaire, moteur interne.
 - **Corewar** — VM + assembleur + “warriors”, projet algorithmique avancé.
