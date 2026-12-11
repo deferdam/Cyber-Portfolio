@@ -29,8 +29,9 @@ Ce que fait la version 15.14 (décembre 2026), en mots simples :
 - **Réentraînement de l’IA encadré** : il passe par une validation humaine.
 - **Autocontrôles de santé** : les administrateurs sont prévenus quand l’outil lui-même a un problème.
 - **Détection Windows, Linux et cloud**, avec corrélation (règles SigmaHQ, MITRE ATT&CK et ATLAS).
-- **Réponse sous contrôle humain** : Kyberen prépare la commande de réponse (bloquer une adresse,
-  etc.) et c’est un humain qui la lance ; Kyberen n’exécute jamais lui-même une action de confinement.
+- **Réponse sous contrôle humain** : un blocage d’adresse sur le pare-feu Windows, limité dans
+  le temps et réversible, se lance sur un clic humain ; aucune action automatique dans cette version.
+  Prévu : l’automatique, seulement pour les actions qu’un admin arme après une période de simulation.
   L’IA propose, un humain décide.
 
 L’historique des versions d’apprentissage (v1 à v13.4), avant que le projet devienne Kyberen, est
