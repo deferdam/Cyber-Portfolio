@@ -29,8 +29,9 @@ Ce que fait la version 15.14 (décembre 2026), en mots simples :
 - **Réentraînement de l’IA encadré** : il passe par une validation humaine.
 - **Autocontrôles de santé** : les administrateurs sont prévenus quand l’outil lui-même a un problème.
 - **Détection Windows, Linux et cloud**, avec corrélation (règles SigmaHQ, MITRE ATT&CK et ATLAS).
-- **Réponse sous contrôle humain** : les actions de réponse (bloquer une adresse, etc.) se font
-  seulement sur un clic humain ; aucune action automatique. L’IA propose, un humain décide.
+- **Réponse sous contrôle humain** : Kyberen prépare la commande de réponse (bloquer une adresse,
+  etc.) et c’est un humain qui la lance ; Kyberen n’exécute jamais lui-même une action de confinement.
+  L’IA propose, un humain décide.
 
 L’historique des versions d’apprentissage (v1 à v13.4), avant que le projet devienne Kyberen, est
 résumé dans [`Projects/SIEM_SOAR/`](Projects/SIEM_SOAR/README.md).
